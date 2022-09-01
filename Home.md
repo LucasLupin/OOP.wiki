@@ -5,3 +5,4 @@
 * [PersonObjekter](https://github.com/LucasLupin/OOP/tree/main/PersonObjekter)
 * [Spotiflix](https://github.com/LucasLupin/OOP/tree/main/OOPSpotiflix)
 * [Person2](https://github.com/LucasLupin/OOP/tree/main/Person2)
+* [FiskOop](https://github.com/LucasLupin/OOP/tree/main/FiskOop)
